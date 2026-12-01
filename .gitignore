@@ -40,3 +40,6 @@ tmp/
 *.log
 *.tmp
 *.bak
+
+# proprietary
+sources/_locals/first-try
