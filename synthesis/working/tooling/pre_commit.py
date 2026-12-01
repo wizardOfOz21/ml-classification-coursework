@@ -6,8 +6,8 @@ import subprocess
 import sys
 import tempfile
 
-ROOT = Path(__file__).resolve().parents[1]
-REPORTS = ('build/solution.stats.txt', 'project.stats.txt')
+ROOT = Path(__file__).resolve().parents[3]
+REPORTS = ('synthesis/working/build/solution.stats.txt', 'project.stats.txt')
 
 
 def main():
@@ -21,12 +21,12 @@ def main():
             cwd=ROOT, check=True,
         )
         subprocess.run(
-            [sys.executable, '-m', 'tooling.build.statistics'], cwd=snapshot, check=True,
+            [sys.executable, '-m', 'synthesis.working.tooling.build.statistics'], cwd=snapshot, check=True,
         )
         env = os.environ.copy()
         env.update(GIT_DIR=git_dir, GIT_WORK_TREE=str(snapshot))
         subprocess.run(
-            [sys.executable, '-m', 'tooling.project_stats'],
+            [sys.executable, '-m', 'synthesis.working.tooling.project_stats'],
             cwd=snapshot, env=env, check=True,
         )
         for name in REPORTS:

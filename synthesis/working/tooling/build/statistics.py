@@ -37,7 +37,7 @@ def write_statistics(notebook_path):
 
 
 def main():
-    from tooling.common import ROOT, load_config
+    from synthesis.working.tooling.common import ROOT, load_config
     write_statistics(ROOT / load_config()['output'])
 
 

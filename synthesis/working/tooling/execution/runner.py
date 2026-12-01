@@ -8,9 +8,9 @@ import tempfile
 import nbformat
 from nbclient import NotebookClient
 from jupyter_client import KernelManager
-from tooling.common import ROOT, load_config
-from tooling.build.builder import build_notebook
-from tooling.build.statistics import write_statistics
+from synthesis.working.tooling.common import ROOT, load_config
+from synthesis.working.tooling.build.builder import build_notebook
+from synthesis.working.tooling.build.statistics import write_statistics
 
 
 def run(timeout=300):

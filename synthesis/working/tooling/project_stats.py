@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import subprocess
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def main():
@@ -13,7 +13,7 @@ def main():
     )
     files = sorted({ROOT / name.decode('utf-8', errors='surrogateescape')
                     for name in result.stdout.split(b'\0') if name})
-    reports = {ROOT / 'project.stats.txt', ROOT / 'build/solution.stats.txt'}
+    reports = {ROOT / 'project.stats.txt', ROOT / 'synthesis/working/build/solution.stats.txt'}
     files = [path for path in files
              if path.is_file() and not path.is_symlink() and path not in reports]
     size = code_lines = text_lines = notebooks = 0

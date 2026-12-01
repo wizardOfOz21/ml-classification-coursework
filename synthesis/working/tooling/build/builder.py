@@ -7,8 +7,8 @@ from uuid import uuid4
 
 import nbformat
 
-from tooling.common import ROOT, load_config
-from tooling.build.statistics import write_statistics
+from synthesis.working.tooling.common import ROOT, load_config
+from synthesis.working.tooling.build.statistics import write_statistics
 
 
 def copy_dataset(root, directory):
@@ -58,8 +58,8 @@ def build_notebook(root=ROOT, output=None):
     nbformat.validate(notebook)
     if output is not None:
         output = Path(output).resolve()
-        if output.suffix != '.ipynb' or output.is_relative_to(root / 'src'):
-            raise ValueError('Output must be an .ipynb file outside src/')
+        if output.suffix != '.ipynb' or output.is_relative_to(root / 'synthesis/working/src'):
+            raise ValueError('Output must be an .ipynb file outside synthesis/working/src/')
         copy_dataset(root, output.parent)
         nbformat.write(notebook, output)
     return notebook

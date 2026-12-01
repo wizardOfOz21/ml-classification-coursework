@@ -1,0 +1,5 @@
+{
+  "entry": "synthesis/working/src/_index.ipynb",
+  "output": "synthesis/working/build/solution.ipynb",
+  "dataset": "sources/_cache/SRC-002/credit_risk_dataset.csv"
+}
