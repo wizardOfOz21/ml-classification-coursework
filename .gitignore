@@ -45,3 +45,6 @@ tmp/
 sources/_locals/first-try
 sources/_locals/practices
 /sources/proprietary.txt
+
+# Непубличный notebook Google Colab
+/sources/_cache/SRC-003/
