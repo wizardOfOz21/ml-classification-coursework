@@ -15,5 +15,5 @@ Base: работа
 
 Delivering
 
-Alternatives: handover (передача), submission (сдача), shipping (отгрузка), presenting (представление)
+Alternatives: wrapping (оформление и упаковка результата для передачи), handover (передача), submission (сдача), shipping (отгрузка), presenting (представление)
 Base: сдача
