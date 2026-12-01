@@ -43,3 +43,5 @@ tmp/
 
 # proprietary
 sources/_locals/first-try
+sources/_locals/practices
+/sources/proprietary.txt
